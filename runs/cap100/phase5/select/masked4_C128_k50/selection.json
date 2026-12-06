@@ -1,0 +1,76 @@
+{
+  "base_config": {
+    "H": 24,
+    "L": 96,
+    "condition": 4,
+    "experiment": "masked_tcn",
+    "label": "masked4_C128_k50",
+    "model": "masked_tcn",
+    "model_kwargs": {
+      "k": 0.5,
+      "weights": "signed_constant",
+      "width": 128
+    },
+    "phase": 5,
+    "revin": true,
+    "train": {
+      "batch_size": 256,
+      "drop_last": false,
+      "group_by_time": false,
+      "lr_schedule": "constant",
+      "max_epochs": 100,
+      "patience": 10,
+      "train_alphas": [
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "val_alphas": [
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ]
+    },
+    "train_dataset": "ETTh1"
+  },
+  "chosen_lr": 0.0003,
+  "grid": [
+    0.0001,
+    0.0003,
+    0.001,
+    0.003
+  ],
+  "rule": "PLAN D15: lowest ETTh1 val MSE at seed 0; ties to the smaller lr",
+  "runs": {
+    "0.0001": {
+      "best_epoch": 100,
+      "best_val_mse": 0.48352392913513986,
+      "commit": "49d70a46ac98ba07cb5465ebcef78650e9e9aafb",
+      "dirty": false,
+      "run": "lr0.0001"
+    },
+    "0.0003": {
+      "best_epoch": 100,
+      "best_val_mse": 0.45382964820003635,
+      "commit": "49d70a46ac98ba07cb5465ebcef78650e9e9aafb",
+      "dirty": false,
+      "run": "lr0.0003"
+    },
+    "0.001": {
+      "best_epoch": 45,
+      "best_val_mse": 0.46180806033714217,
+      "commit": "49d70a46ac98ba07cb5465ebcef78650e9e9aafb",
+      "dirty": false,
+      "run": "lr0.001"
+    },
+    "0.003": {
+      "best_epoch": 9,
+      "best_val_mse": 0.49333997054606926,
+      "commit": "49d70a46ac98ba07cb5465ebcef78650e9e9aafb",
+      "dirty": false,
+      "run": "lr0.003"
+    }
+  }
+}
