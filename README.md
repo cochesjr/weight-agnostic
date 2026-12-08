@@ -1,6 +1,6 @@
 # Weight-agnostic masks for forecasting under distribution shift
 
-CS4644 group project. See `PLAN.md` for the plan and design decisions (D1–D37), `SUMMARY.md`
+CS4644/7643 group project. See `PLAN.md` for the plan and design decisions (D1–D37), `SUMMARY.md`
 for the results, and `reports/` for the proposal, milestone and final reports and the presentation slides.
 
 ## Setup
